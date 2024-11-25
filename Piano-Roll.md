@@ -43,6 +43,11 @@ Selecting an item in the history listbox will restore the accompanying piano rol
 
 Utilizing Undo/Redo changes the selection in the history listbox. 
 
+## Context Menu
+
+The Piano Roll has a feature-rich context menu accessible by right-clicking while hovering over any non-button column.
+
+
 
 
 
