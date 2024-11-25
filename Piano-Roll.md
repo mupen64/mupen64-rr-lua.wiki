@@ -29,7 +29,9 @@ To modify the buttons, left- or right-click any of the button cells.
 
 ## Joystick
 
-The joystick
+The joystick allows modifying the joystick values in the current selection. 
+
+If there's no selection or the Piano Roll is in read-only mode, the joystick won't be interactable and display grayed out.
 
 ## History
 
