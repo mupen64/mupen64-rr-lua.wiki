@@ -28,7 +28,7 @@ The list can be frozen, which prevents it being changed, or reset, which clears 
 
 ## Load Latest ROM
 
-Starts emulation with the first element in the recent ROMs list.
+Starts emulation with the first element in the recent ROM list.
 
 ## Exit
 
@@ -81,3 +81,189 @@ Same as loading a savestate from a slot, but from a file.
 ## Current Save State
 
 Allows choosing the current savestate slot.
+
+# Options
+
+## Full Screen
+
+Toggles the full-screen mode.
+
+This operation is implemented by the video plugin and can vary in quality and stability.
+
+## Plugin Settings
+
+### Video Settings
+
+Shows the settings dialog for the currently selected video plugin.
+
+### Audio Settings
+
+Shows the settings dialog for the currently selected audio plugin.
+
+### Input Settings
+
+Shows the settings dialog for the currently selected input plugin.
+
+### RSP Settings
+
+Shows the settings dialog for the currently selected RSP plugin.
+
+## Show Statusbar
+
+Shows or hides the statusbar.
+
+## Settings
+
+Shows the settings dialog.
+
+# Movie
+
+## Start Movie Recording...
+
+Shows the movie dialog, allowing you to specify various parameters about the movie before starting a recording.
+
+## Start Movie Playback...
+
+Shows the movie dialog, allowing you to choose a movie.
+
+If a movie is being recorded or played back already, the task will be stopped without a prompt.
+
+If emulation isn't running, the emulator will try to find and use the most appropriate ROM in your ROM library (as specified by `Options > Settings... > Directories > Rombrowser`). Should no matching ROM be found, an error message will be displayed.
+
+## Stop Movie
+
+Stops playing back or recording a movie.
+
+## Recent Movies
+
+Contains a list of the most recently played or recorded movies, with the latest ones at the top.
+
+The list can be frozen, which prevents it being changed, or reset, which clears all items.
+
+## Load Latest Movie
+
+Starts movie playback with the first element in the recent movie list.
+
+## Loop Movie Playback
+
+Enables or disables movie playback looping.
+
+If enabled, movies will restart from the beginning once they've played to the end.
+
+## Read-Only
+
+Enables or disables read-only mode.
+
+If enabled, rerecording is disabled and it becomes impossible to modify the currently playing movie.
+
+This means that loading a savestate created during the currently playing movie won't begin recording from the point of the savestate onwards, but keep the playback state. Additionally, the Piano Roll also enters read-only mode and disallows modification of inputs.
+
+# Utilities
+
+## Show RAM start...
+
+Shows the address of the RDRAM buffer and allows copying an auto-generated Config.xml entry for [STROOP](https://github.com/SM64-TAS-ABC/STROOP).
+
+## Show Statistics...
+
+Shows statistics about your usage of the program.
+
+The playtime is measured in game time.
+
+## Start Trace Logger...
+
+Starts or stops the trace logger.
+
+The trace logger can generate logs for both the interpreted and recompiled cores.
+
+The log format, either text or binary, can be chosen by the user.
+
+## CoreDbg...
+
+Shows the CoreDbg dialog.
+
+Only available when using the Pure Interpreter core.
+
+CoreDbg is a rudimentary debugger which allows pausing and stepping through the emulator core's execution. It also provides other features for testing, such as a cartridge tilt (DMA read interference), or RSP toggle.
+
+## Run...
+
+Shows the Run dialog.
+
+The Run dialog displays recently used items from all recent lists.
+
+Double-clicking an item or selecting it and pressing "Ok" will execute the associated action with the specified item, such as starting emulation with a ROM or playing a movie.
+
+## Cheats...
+
+Shows the Cheats dialog.
+
+(TODO: Needs separate page)
+
+## Seek To...
+
+Shows the Seeker dialog.
+
+Requires movie recording or playback to be active.
+
+Allows navigating to a specific frame in a movie.
+
+The target frame input must follow the seek frame format:
+
+- Absolute mode (e.g.: `490`, seeks to frame 490 in the movie)
+- Now-relative mode (e.g.: `+100`, seeks to 100 frames from now, or `-100`, which seeks to 100 frames before the current frame)
+- End-relative mode (e.g.: `^80`, seeks to the 80th-to-last frame)
+
+As seek operations can be long-running, the Seeker will display the progress until the operation is finished.
+
+## Piano Roll
+
+Shows the Piano Roll dialog.
+
+(TODO: Needs separate page)
+
+## Video Capture
+
+### Start Capture...
+
+Starts a video capture with the current capture settings.
+
+### Start From Preset...
+
+Starts a video capture with the current capture settings and using the last selected codec preset.
+
+Requires a non-preset capture to have been started prior.
+
+Only affects capture with the VFW encoder.
+
+### Stop Capture
+
+Stops the currently running video capture.
+
+# Help
+
+## About Mupen64...
+
+Shows information about the program.
+
+# Lua Script
+
+## New Instance...
+
+Shows a Lua Instance dialog.
+
+(TODO: Needs separate page)
+
+## Recent Scripts
+
+Contains a list of the most recently used scripts, with the latest ones at the top.
+
+The list can be frozen, which prevents it being changed, or reset, which clears all items.
+
+## Load Latest Script
+
+Starts a Lua script with the first element in the recent script list.
+
+## Close All
+
+Stops all running Lua scripts.
