@@ -1,20 +1,5 @@
 # Interface
 
-## Statusbar 0-index
-
-> [!NOTE]  
-> This option is only kept around for powerusers. Note that the indicies disabled when it's enabled don't represent the real state of the VCR engine and may cause confusion when combined with other tools, such as the Piano Roll.
-
-Shows indicies in the statusbar in the statusbar relative to 0 instead of 1.
-
-## Statusbar allow scale down
-
-Allows the statusbar to scale down its segments to fit inside the window.
-
-## Statusbar allow scale up
-
-Allows the statusbar to scale up its segments to fill the window.
-
 ## Pause when unfocused
 
 Pauses emulation when the main window isn't in focus.
@@ -50,10 +35,20 @@ Uses the new task queue-based Async Executor implementation.
 On - Lower interaction latency, longer queue processing times when actions are spammed
 Off - Higher interaction latency
 
-## Async Executor Cuzz
+# Statusbar
 
-> [!CAUTION]
-> This option is only for debugging use.
+## Zero-index
 
-Applies concurrency fuzzing to the new Async Executor.
+> [!NOTE]  
+> This option is only kept around for powerusers. Note that the indicies disabled when it's enabled don't represent the real state of the VCR engine and may cause confusion when combined with other tools, such as the Piano Roll.
+
+Shows indicies in the statusbar in the statusbar relative to 0 instead of 1.
+
+## Scale down to fit window
+
+Allows the statusbar to scale down its segments to fit inside the window.
+
+## Scale up to fill window
+
+Allows the statusbar to scale up its segments to fill the window.
 
