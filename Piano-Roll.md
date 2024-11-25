@@ -20,8 +20,16 @@ The Piano Roll is divided into 3 main sections:
 
 The list is comprised of columns representing the playhead, the frame index, controller joystick and buttons, and rows containing the input data for a specific frame.   
 
+To move the playhead, click or drag in the first column. The piano roll will become gray and non-interactable until the emulator has reached the desired frame.
+
+To change the selection, click on either the "Frame", "X", or "Y" columns while optionally holding <kbd>Ctrl</kbd> or <kbd>Shift</kbd>.
+
+To modify the buttons, left- or right-click any of the button cells.
+
 
 ## Joystick
+
+The joystick
 
 ## History
 
