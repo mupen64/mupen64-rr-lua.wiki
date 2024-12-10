@@ -7,6 +7,10 @@ Recommended IDEs are:
 - [Visual Studio 2022](https://visualstudio.microsoft.com/vs/)
 - [Rider](https://www.jetbrains.com/rider/)
 
+## Additional context - Rider
+
+It's recommended to disable "Use external console" (Run > Modify Run Configuration...), as it breaks spdlog's text coloring and reduces both startup and runtime performance.
+
 # Commit Style
 
 Commits should, if possible, be reduced to individual work units and not contain multiple unrelated changes, barring situations where, for example, API changes require updating callsites.
