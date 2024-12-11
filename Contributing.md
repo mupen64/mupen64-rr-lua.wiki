@@ -25,13 +25,13 @@ The commits should be formatted as follows:
 
 - `Dev` (internal change with little to no effect on users)
 - `Fix` (a bugfix)
-- `Feature` (a new feature or noteworthy change in functionality of an existing feature).
+- `Feat` (a new feature or noteworthy change in functionality of an existing feature).
 
 Example commits:
 
 `AVIEncoder/Fix: Fix encoder crashing on frame 32`
 
-`ConfigDialog/Feature: Add reset settings button`
+`ConfigDialog/Feat: Add reset settings button`
 
 # Program Structure
 
