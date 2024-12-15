@@ -91,3 +91,9 @@ Try using FFmpeg instead.
 The memory pressure can be very high during the first 30 frames of capture, leaving Mupen to operate with barely a few megabytes of memory.
 
 Avoid performing any action in the UI, such as opening dialogs or starting movie playback.
+
+## I am getting the error "Audio frequency changed during capture. The capture will be stopped."
+
+The emulator can't be reset during a capture.
+
+Consequently, you shouldn't do anything which resets the emulator, such as pressing `Reset ROM` or playing back a movie which starts from console startup, while a capture is running.
