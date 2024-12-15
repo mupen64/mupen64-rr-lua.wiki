@@ -4,7 +4,7 @@ This page details some tips for capturing.
 
 # 1 - Choose a video plugin
 
-## ✅ Do
+✅ Do
 
 Use a video plugin which either:
 
@@ -14,7 +14,7 @@ or
 
 - implements readScreen correctly (e.g. GLideN64)
 
-## ❌ Don't
+❌ Don't
 
 Use a plugin such as Jabo's Direct3D8 or Direct64, as they are too unstable during capture.
 
@@ -43,6 +43,7 @@ If FFmpeg is still not detected by Mupen, check that the FFmpeg path in the Mupe
 This mode captures only the video plugin output. 
 
 ✅ Offers the best performance, especially if the chosen video plugin implements MGE.
+
 ❌ Graphics drawn by Lua scripts will not be visible.
 
 ## Window
@@ -50,6 +51,7 @@ This mode captures only the video plugin output.
 This mode captures the Mupen window.
 
 ✅ Doesn't require a graphics plugin which implements MGE.
+
 ❌ Graphics drawn by Lua scripts will not be visible.
 
 ## Screen
@@ -57,8 +59,11 @@ This mode captures the Mupen window.
 This mode captures the entire screen and crops the image to the Mupen window.
 
 ✅ Doesn't require a graphics plugin which implements MGE.
+
 ✅ Graphics drawn by Lua scripts will be visible.
+
 ❌ Requires the Mupen window to be kept visible and unoccluded at all times.
+
 ❌ Poor performance.
 
 ## Hybrid
@@ -66,5 +71,7 @@ This mode captures the entire screen and crops the image to the Mupen window.
 This mode captures the game graphics using the video plugin and composites Lua graphics on top.
 
 ✅ Graphics drawn by Lua scripts will be visible.
+
 ✅ Offers good performance.
+
 ❌ High memory requirements.
