@@ -75,3 +75,19 @@ This mode captures the game graphics using the video plugin and composites Lua g
 ✅ Offers good performance.
 
 ❌ High memory requirements.
+
+# Troubleshooting
+
+## Mupen crashes after a few frames have gone by
+
+### When encoding at large resolutions using VFW
+
+Mupen might have run out of memory.
+
+Try using FFmpeg instead.
+
+### When encoding at large resolutions using FFmpeg
+
+The memory pressure can be very high during the first 30 frames of capture, leaving Mupen to operate with barely a few megabytes of memory.
+
+Avoid performing any action in the UI, such as opening dialogs or starting movie playback.
