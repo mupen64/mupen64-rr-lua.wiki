@@ -72,6 +72,8 @@ This mode captures the game graphics using the video plugin and composites Lua g
 
 ✅ Graphics drawn by Lua scripts will be visible.
 
+✅ Doesn't require a graphics plugin which implements MGE.
+
 ✅ Offers good performance.
 
 ❌ High memory requirements.
