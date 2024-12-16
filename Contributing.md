@@ -29,9 +29,9 @@ The commits should be formatted as follows:
 
 Example commits:
 
-`AVIEncoder/Fix: Fix encoder crashing on frame 32`
+`AVIEncoder/Fix: Encoder crashing on frame 32`
 
-`ConfigDialog/Feat: Add reset settings button`
+`ConfigDialog/Feat: Reset settings button`
 
 # Program Structure
 
