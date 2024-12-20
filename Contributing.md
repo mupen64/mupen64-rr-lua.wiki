@@ -23,10 +23,10 @@ The commits should be formatted as follows:
 
 `Kind` loosely specifies the groups affected by the change. Can be: 
 
-- `Dev` (internal change with little to no effect on users)
-- `Fix` (a bugfix)
 - `Feat` (a new feature or noteworthy change in functionality of an existing feature).
-- `Chg` (a change relevant to the user but not of particular importance)
+- `Chg` (a change relevant to the user)
+- `Fix` (a bugfix)
+- `Dev` (internal change with little to no effect on users)
 
 Example commits:
 
