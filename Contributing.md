@@ -58,3 +58,7 @@ This layer must be driven by the view layer, and is allowed to call into contrac
 The view layer contains references to the other layers, implements the required contracts, and drives the view layer.
 
 Platform-specific references (e.g.: Windows.h) are only permitted in the view layer.
+
+## Util
+
+Scripts and various other utilities which aren't directly a part of the emulator.
