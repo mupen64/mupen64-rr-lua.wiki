@@ -29,6 +29,34 @@ They are made up of a 1024-byte long header, followed by a variable-size sequenc
 | char[64] (ASCII) | RSP Plugin Name | The name of the RSP plugin used during movie recording |
 | char[222] (UTF-8) | Author | The movie's author |
 | char[256] (UTF-8) | Description | Additional info about the movie |
+| uint32_t[sample_count] | Input data | Array of input data of element count `Sample count`<br>See input sample section.
+
+## Input Sample
+
+An input sample consists of 32 bits and represents the input state for a specific frame.
+
+It is structured as follows:
+
+| Bit length | Name | Additional info |
+| - | - | - |
+| 1 | C-Right |
+| 1 | C-Left |
+| 1 | C-Down |
+| 1 | C-Up |
+| 1 | R |
+| 1 | L |
+| 1 | Reserved (1) | If both reserved fields are set, the emulator will reset on that frame.
+| 1 | Reserved (2) |
+| 1 | D-Right |
+| 1 | D-Left |
+| 1 | D-Down |
+| 1 | D-Up |
+| 1 | Start |
+| 1 | Z |
+| 1 | B |
+| 1 | A |
+| 8 | Joystick X | Interpreted as `int8_t`
+| 8 | Joystick Y | Interpreted as `int8_t`
 
 ## Extended Format
 
