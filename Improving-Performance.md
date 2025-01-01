@@ -45,5 +45,7 @@ The current choice of plugins for an optimal balance between stability and perfo
 
 For better performance but reduced stability, GLideN64 can be used.
 
+For TASing workloads which don't use the [[Piano Roll|Piano Roll]], [TASInput](https://github.com/Mupen64-Rewrite/TASInput) can be used.
+
 A new alternative to the Mupen64 HLE RSP Plugin is the Mupen64 port of the [Mupen64plus RSP plugin](https://github.com/Aurumaker72/mupen64plus-rsp-hle).
 
