@@ -34,6 +34,18 @@ Example commits:
 
 `ConfigDialog/Feat: Reset settings button`
 
+# Copyright Header
+
+Every non-library file must contain the following header:
+
+```cpp
+/*
+ * Copyright (c) 2025, Mupen64 maintainers, contributors, and original authors (Hacktarux, ShadowPrince, linker).
+ *
+ * SPDX-License-Identifier: GPL-2.0-or-later
+ */
+```
+
 # Program Structure
 
 The project is divided into 3 layers: Shared, Core, and View. 
