@@ -19,7 +19,7 @@ The commits should be formatted as follows:
 
 `[Module]/[Kind]: [Description]`
 
-`Module` describes the module affected by the commit, usually by filename (e.g.: `EncodingManager.cpp`)
+`Module` describes the module affected by the commit, usually by filename (e.g.: `view/capture/EncodingManager.cpp` -> `EncodingManager`)
 
 `Kind` loosely specifies the groups affected by the change. Can be: 
 
