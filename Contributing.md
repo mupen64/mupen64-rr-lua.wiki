@@ -17,9 +17,21 @@ Commits should, if possible, be reduced to individual work units and not contain
 
 The commits should be formatted as follows:
 
-`[Module]/[Kind]: [Description]`
+`[Scope]/[Kind]: [Description]`
 
-`Module` describes the module affected by the commit, usually by filename (e.g.: `view/capture/EncodingManager.cpp` -> `EncodingManager`)
+## Module
+
+`Scope` can describe either a general scope, or, in most cases, the module affected by the commit, usually by filename (e.g.: `view/capture/EncodingManager.cpp` -> `EncodingManager`)
+
+Special scopes:
+
+- `Chore` (maintenance that has to be done at regular intervals, such as README or Copyright header updates)
+- `Doc` (documentation)
+- `Build` (build system or compiler option changes)
+- `CI` (changes to CI workflows)
+- `Arch` (architectural changes)
+
+## Kind
 
 `Kind` loosely specifies the groups affected by the change. Can be: 
 
