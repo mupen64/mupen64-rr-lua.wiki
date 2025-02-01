@@ -11,6 +11,11 @@ Recommended IDEs are:
 
 It's recommended to disable "Use external console" (Run > Modify Run Configuration...), as it breaks spdlog's text coloring and reduces both startup and runtime performance.
 
+Additionally, Rider users should disable ReSharper Build if it doesn't affect their workflow, as it introduces a large amount of latency to the build start.
+
+![grafik](https://github.com/user-attachments/assets/5ba2e168-c777-486a-b06b-a36e9663988d)
+
+
 # Commit Style
 
 Commits should, if possible, be reduced to individual work units and not contain multiple unrelated changes, barring situations where, for example, API changes require updating callsites.
