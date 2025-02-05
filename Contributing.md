@@ -65,22 +65,15 @@ Every non-library file must contain the following header:
 
 # Program Structure
 
-The project is divided into 3 layers: Shared, Core, and View. 
+Mupen64 is currently divided into two parts: its Core, and its Windows GUI.
 
-The layered approach should be respected in new commits, such that no architectural violations (such as directly accessing UI elements in the emulation core) are introduced.
+## <img src="https://github.com/user-attachments/assets/fa3b86d8-6bcf-4b65-a575-4ea2930a516c" width="64" align="center"/> Core 
 
-## Core
+The core implements emulation functionality and defines an API which allows it to be driven externally.
 
-The core layer contains the emulation core data and code, with access to the shared layer, STL, and project libraries.
+Must be platform-agnostic.
 
-This layer must be driven by the view layer, and is allowed to call into contract functions defined in the shared layer and implemented in the view layer.
+## <img src="https://github.com/user-attachments/assets/28439517-0e7a-41d6-829d-c2bd2f065d14" width="64" align="center"/> Views.Win32
 
-## View
+The Win32 implementation of a Mupen64 GUI.
 
-The view layer contains references to the other layers, implements the required contracts, and drives the view layer.
-
-Platform-specific references (e.g.: Windows.h) are only permitted in the view layer.
-
-## Util
-
-Scripts and various other utilities which aren't directly a part of the emulator.
