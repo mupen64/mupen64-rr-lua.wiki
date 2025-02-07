@@ -77,3 +77,26 @@ Must be platform-agnostic.
 
 The Win32 implementation of a Mupen64 GUI.
 
+# Reading and using Crashlogs
+
+1. Find the stacktrace
+
+```
+[2025-02-06 18:58:07.911] [View] [critical] Stacktrace:
+[2025-02-06 18:58:07.946] [View] [critical] mupen64_119_9_avx2+0xA2AB6
+[2025-02-06 18:58:07.946] [View] [critical] mupen64_119_9_avx2+0xD304A
+[2025-02-06 18:58:07.950] [View] [critical] ntdll!RtlGetFullPathName_UEx+0x13F
+[2025-02-06 18:58:07.950] [View] [critical] ntdll!RtlGetFullPathName_UEx+0x7B
+```
+
+2. Identify the frame you want to look at
+
+```
+0xA2AB6
+```
+
+3. Open x32dbg
+
+4. Open the "Go to" dialog by pressing Ctrl + G
+
+5. Navigate to `0x00400000` + `[Your Address]`
