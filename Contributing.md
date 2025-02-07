@@ -30,11 +30,11 @@ The commits should be formatted as follows:
 
 Special scopes:
 
-- `Chore` (maintenance that has to be done at regular intervals, such as README or Copyright header updates)
-- `Doc` (documentation)
-- `Build` (build system or compiler option changes)
-- `CI` (changes to CI workflows)
-- `Arch` (architectural changes)
+- `Chore` (maintenance that has to be done at regular intervals, such as README or Copyright header updates, requires `Dev` kind)
+- `Doc` (documentation, requires `Dev` kind)
+- `Build` (build system or compiler option changes, requires `Dev` kind)
+- `CI` (changes to CI workflows, requires `Dev` kind)
+- `Arch` (architectural changes, requires `Dev` kind)
 
 ## Kind
 
