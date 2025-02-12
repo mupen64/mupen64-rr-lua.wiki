@@ -100,3 +100,9 @@ The Win32 implementation of a Mupen64 GUI.
 4. Open the "Go to" dialog by pressing Ctrl + G
 
 5. Navigate to `0x00400000` + `[Your Address]`
+
+# Code Style
+
+Code formatting must, to the furthest possible extent, abide by the [.clang-format](https://github.com/mkdasher/mupen64-rr-lua-/blob/master/.clang-format) file provided in the repository root.
+
+
