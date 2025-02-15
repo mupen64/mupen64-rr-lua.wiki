@@ -38,45 +38,13 @@ If FFmpeg is still not detected by Mupen, check that the FFmpeg path in the Mupe
 
 # 3 - Choose a mode
 
-## Plugin
+|                                   | Plugin | Window | Screen | Hybrid |
+|-----------------------------------|--------|--------|--------|--------|
+| Performance is acceptable         | ✅ | ✅ | ❌ | ✅ |
+| Lua Capture                       | ❌ | ❌ | ✅ | ✅ |
+| Works when minimized or occluded  | ✅ | ✅ | ❌ | ✅ |
 
-This mode captures only the video plugin output. 
-
-✅ Offers the best performance, especially if the chosen video plugin implements MGE.
-
-❌ Graphics drawn by Lua scripts will not be visible.
-
-## Window
-
-This mode captures the Mupen window.
-
-✅ Doesn't require a graphics plugin which implements MGE.
-
-❌ Graphics drawn by Lua scripts will not be visible.
-
-## Screen
-
-This mode captures the entire screen and crops the image to the Mupen window.
-
-✅ Doesn't require a graphics plugin which implements MGE.
-
-✅ Graphics drawn by Lua scripts will be visible.
-
-❌ Requires the Mupen window to be kept visible and unoccluded at all times.
-
-❌ Poor performance.
-
-## Hybrid
-
-This mode captures the game graphics using the video plugin and composites Lua graphics on top.
-
-✅ Graphics drawn by Lua scripts will be visible.
-
-✅ Doesn't require a graphics plugin which implements MGE.
-
-✅ Offers good performance.
-
-❌ High memory requirements.
+It's generally recommended to only use the Hybrid capture mode, unless you have special requirements.
 
 # Troubleshooting
 
