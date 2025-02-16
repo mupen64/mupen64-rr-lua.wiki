@@ -21,6 +21,6 @@ A non-exhaustive list:
 
 [Mupen64 HLE RSP](https://github.com/Aurumaker72/hacktarux-azimer-rsp-hle) - Fast RSP plugin
 
-# Lua Scripts
+## Lua Scripts
 
 [SM64 Lua Redux](https://github.com/Mupen64-Rewrite/SM64LuaRedux) - Powerful TASing utility for Super Mario 64
