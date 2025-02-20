@@ -72,8 +72,7 @@ The mapping of Mupen64 versions to extended version numbers is as follows:
 | - | - |
 | < 1.1.9 | 0 |
 | 1.1.9 | 1 |
-| 1.1.9-2 | 1 |
-| 1.1.9-3 | 1 |
+| 1.1.9-x | 1 |
 
 ### Flags
 
