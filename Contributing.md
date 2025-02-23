@@ -35,6 +35,7 @@ Special scopes:
 - `Build` (build system or compiler option changes, requires `Dev` kind)
 - `CI` (changes to CI workflows, requires `Dev` kind)
 - `Arch` (architectural changes, requires `Dev` kind)
+- `Other` (changes which don't fit any other category)
 
 ## Kind
 
