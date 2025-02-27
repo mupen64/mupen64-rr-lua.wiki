@@ -48,6 +48,7 @@ It's generally recommended to only use the Hybrid capture mode, unless you have 
 
 # Troubleshooting
 
+## The recording is black and has audio
 ## Mupen crashes after a few frames have gone by
 
 ### When encoding at large resolutions using VFW
