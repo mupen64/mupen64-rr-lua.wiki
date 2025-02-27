@@ -48,18 +48,19 @@ It's generally recommended to only use the Hybrid capture mode, unless you have 
 
 # Troubleshooting
 
-## The recording is black and has audio
+## The recording is black but has audio
+
+Check that you have selected a capture mode compatible with your use-case. It's recommended to use the Hybrid capture mode.
+
+If using FFmpeg, verify that your encoding parameters are valid and accepted by FFmpeg by checking the debug output.
+
 ## Mupen crashes after a few frames have gone by
 
-### When encoding at large resolutions using VFW
-
-Mupen might have run out of memory.
+If you are encoding at large resolutions using VFW, Mupen might have run out of memory.
 
 Try using FFmpeg instead.
 
-### When encoding at large resolutions using FFmpeg
-
-The memory pressure can be very high during the first 30 frames of capture, leaving Mupen to operate with barely a few megabytes of memory.
+If you are encoding at large resolutions using FFmpeg, the memory pressure can be very high during the first 30 frames of capture, leaving Mupen to operate with barely a few megabytes of memory.
 
 Avoid performing any action in the UI, such as opening dialogs or starting movie playback.
 
