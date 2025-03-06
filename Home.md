@@ -13,11 +13,11 @@ A non-exhaustive list:
 
 ## Plugins
 
-[better glN64](https://github.com/Madghostek/better-gln64) - Lightweight video plugin with MGE support
+[better-gln64](https://github.com/Madghostek/better-gln64) - Lightweight video plugin with MGE support
 
 [TASInput](https://github.com/Mupen64-Rewrite/TASInput) - Powerful input plugin designed for TASing
 
-[AziAudio](https://github.com/Mupen64-Rewrite/AziAudio_Legacy) - Feature-rich audio plugin
+[better-azi](https://github.com/Mupen64-Rewrite/better-azi) - Feature-rich audio plugin
 
 [Mupen64 HLE RSP](https://github.com/Aurumaker72/hacktarux-azimer-rsp-hle) - Fast RSP plugin
 
