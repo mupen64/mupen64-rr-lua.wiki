@@ -18,39 +18,17 @@ Additionally, Rider users should disable ReSharper Build if it doesn't affect th
 
 # Commit Style
 
-Commits should, if possible, be reduced to individual work units and not contain multiple unrelated changes, barring situations where, for example, API changes require updating callsites.
-
-The commits should be formatted as follows:
-
-`[Scope]/[Kind]: [Description]`
-
-## Module
-
-`Scope` can describe either a general scope, or, in most cases, the module affected by the commit, usually by filename (e.g.: `view/capture/EncodingManager.cpp` -> `EncodingManager`)
-
-Special scopes:
-
-- `Chore` (maintenance that has to be done at regular intervals, such as README or Copyright header updates, requires `Dev` kind)
-- `Doc` (documentation, requires `Dev` kind)
-- `Build` (build system or compiler option changes, requires `Dev` kind)
-- `CI` (changes to CI workflows, requires `Dev` kind)
-- `Arch` (architectural changes, requires `Dev` kind)
-- `Other` (changes which don't fit any other category)
-
-## Kind
-
-`Kind` loosely specifies the groups affected by the change. Can be: 
-
-- `Feat` (a new feature or noteworthy change in functionality of an existing feature).
-- `Chg` (a change relevant to the user)
-- `Fix` (a bugfix)
-- `Dev` (internal change with little to no effect on users)
+Commit style must adhere to [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/#specification).
 
 Example commits:
 
-`AVIEncoder/Fix: Encoder crashing on frame 32`
+```
+fix(VCR): fix crash when playing a movie while holding B
+```
 
-`ConfigDialog/Feat: Reset settings button`
+```
+feat(ConfigDialog): add plugin config API
+```
 
 # Copyright Header
 
