@@ -54,8 +54,6 @@ Mupen64 is currently divided into two parts: its Core, and its Windows GUI.
 
 The core implements emulation functionality and defines an API which allows it to be driven externally.
 
-Must be platform-agnostic.
-
 ## <img src="https://github.com/user-attachments/assets/28439517-0e7a-41d6-829d-c2bd2f065d14" width="64" align="center"/> Views.Win32
 
 The Win32 implementation of a Mupen64 GUI.
