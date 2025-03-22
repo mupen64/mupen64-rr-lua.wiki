@@ -46,6 +46,14 @@ Advances the emulator by one frame.
 
 The emulator will remain paused after the frame advance operation completes and can be unpaused manually.
 
+## Multi-Frame Advance `n`x
+
+Advances the emulator by the amount of frames specified in the menu item's name.
+
+If the amount of frames to advance by is negative, the emulator will try to go backwards in time. This currently requires a movie to be active.
+
+The emulator will remain paused after the frame advance operation completes and can be unpaused manually.
+
 ## Take Screenshot
 
 Takes a screenshot of the current game view.
@@ -77,6 +85,24 @@ Same as saving a savestate to a slot, but to a file.
 ## Load State As...
 
 Same as loading a savestate from a slot, but from a file.
+
+## Undo Load State
+
+Restores the state which was present prior to loading the most recent savestate.
+
+The accompanying option must be enabled in the settings for this to work.
+
+## Multi-Frame Advance +1
+
+Increments the Multi-Frame Advance index by 1.
+
+## Multi-Frame Advance -1
+
+Decrements the Multi-Frame Advance index by 1.
+
+## Multi-Frame Advance Reset
+
+Sets the Multi-Frame Advance index to 0.
 
 ## Current Save State
 
