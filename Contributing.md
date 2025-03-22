@@ -30,6 +30,10 @@ fix(VCR): fix crash when playing a movie while holding B
 feat(ConfigDialog): add plugin config API
 ```
 
+# Changelogs
+
+Generate changelogs using [git-cliff](https://git-cliff.org/).
+
 # Copyright Header
 
 Every non-library file must contain the following header:
