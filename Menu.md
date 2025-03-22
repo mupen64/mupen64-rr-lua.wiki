@@ -268,6 +268,12 @@ Stops the currently running video capture.
 
 # Help
 
+## Check For Updates
+
+Checks for updates by comparing the running program's version to that of the latest GitHub release.
+
+If an update is available, you will get an option to download the new executable.
+
 ## About Mupen64...
 
 Shows information about the program.
