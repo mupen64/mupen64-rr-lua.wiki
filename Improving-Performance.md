@@ -3,7 +3,7 @@ Emulator performance is crucial in an efficient TASing workflow.
 This page details some tips for improving performance.
 
 
-# Increase seek savestate interval
+# Increase or disable seek savestate interval
 
 ![image](https://github.com/user-attachments/assets/06aeb735-21f4-4d5f-b63b-ff0e88ade610)
 
