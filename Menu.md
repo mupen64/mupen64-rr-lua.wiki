@@ -38,7 +38,19 @@ Exits the program.
 
 ## Pause
 
-Pauses or unpauses emulation.
+Pauses or unpauses emulation by 25%.
+
+## Speed Down
+
+Decreases the emulator's speed by 25%.
+
+## Reset Speed
+
+Resets the emulator's speed to 100%.
+
+## Speed Up
+
+Increases the emulator's speed.
 
 ## Frame Advance
 
