@@ -60,6 +60,13 @@ The Win32 implementation of a Mupen64 GUI.
 
 # Reading and using Crashlogs
 
+## 1.2.0 and newer
+
+1. Open the `mupen.dmp` file in WinDbg
+2. Run `!analyze -v`
+
+## Pre-1.2.0
+
 1. Find the stacktrace
 
 ```
