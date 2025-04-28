@@ -1,0 +1,34 @@
+Here you can find frequently asked questions about Mupen64 and its components.
+
+# General
+
+**Q: Why is Fast Forward not going above 60 FPS?**
+
+**A:** Unless you have a really slow machine which is causing the slowness, you've likely selected a faulty audio plugin.
+
+Verify that you aren't using shunyuan’s HLE audio plugin. If you are using another video plugin, check that no settings are enabled in the audio plugin that may indicate synchronization of the emulator to audio (e.g. "Sync game to Audio" in Jabo's). 
+
+
+# Piano Roll
+
+**Q: Why is my controller acting weird?**
+
+**A:** The Piano Roll currently isn't UX-optimized for multi-controller movies.
+
+Editing multicontroller movies is possible, but comes with confusing drawbacks such as the playhead being limited to multiples of the controller count.
+
+---
+
+**Q: Why is the piano roll grayed out and unclickable?**
+
+**A:** Editing functionality is only available during movie recording and when the seek savestate interval is non-0.
+
+Check the settings and change "Savestate interval" to something like 120 or 240.
+
+---
+
+**Q: Why can I click the piano roll, but not the joystick?**
+
+**A:** Verify that you have a selection in the list. The joystick only affects selected frames and when there are none, it's grayed out.
+
+If you have a selection but the input groupbox has the caption "Warping...", you will have to wait until the warp modify operation completes to apply further modifications.
