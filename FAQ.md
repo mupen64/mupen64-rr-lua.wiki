@@ -8,6 +8,11 @@ Here you can find frequently asked questions about Mupen64 and its components.
 
 Verify that you aren't using shunyuan’s HLE audio plugin. If you are using another video plugin, check that no settings are enabled in the audio plugin that may indicate synchronization of the emulator to audio (e.g. "Sync game to Audio" in Jabo's). 
 
+**Q: Can I go back a frame?**
+
+**A:** It's possible to rewind by however many frames you want during movie recording or playback.
+
+To do so, you need to enable Seek Savestates in the settings and use either the Seeker (Ctrl + G) or Multi-Frame Advance (Ctrl + \\)
 
 # Piano Roll
 
