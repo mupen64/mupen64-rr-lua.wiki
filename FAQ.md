@@ -11,15 +11,7 @@ Verify that you aren't using shunyuan’s HLE audio plugin. If you are using ano
 
 # Piano Roll
 
-**Q: Why is my controller acting weird?**
-
-**A:** The Piano Roll currently isn't UX-optimized for multi-controller movies.
-
-Editing multicontroller movies is possible, but comes with confusing drawbacks such as the playhead being limited to multiples of the controller count.
-
----
-
-**Q: Why is the piano roll grayed out and unclickable?**
+**Q: Why is the Piano Roll grayed out and unclickable?**
 
 **A:** Editing functionality is only available during movie recording and when the seek savestate interval is non-0.
 
@@ -27,8 +19,17 @@ Check the settings and change "Savestate interval" to something like 120 or 240.
 
 ---
 
-**Q: Why can I click the piano roll, but not the joystick?**
+**Q: Why can I click the Piano Roll, but not the joystick?**
 
 **A:** Verify that you have a selection in the list. The joystick only affects selected frames and when there are none, it's grayed out.
 
 If you have a selection but the input groupbox has the caption "Warping...", you will have to wait until the warp modify operation completes to apply further modifications.
+
+---
+
+**Q: Why are some clicks in the seek column being ignored?**
+
+**A:** If more than one controller is active, the Piano Roll may behave weirdly due to it not having dedicated columns for each controller.
+
+Editing multicontroller movies is possible because all controllers' input are flattened into the Piano Roll, but comes with confusing drawbacks such as the playhead being limited to multiples of the controller count.
+
