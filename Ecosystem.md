@@ -1,0 +1,17 @@
+The Mupen64 ecosystem consists of the Mupen64 emulator along with tooling, such as plugins and Lua scripts.
+
+A non-exhaustive list:
+
+## Plugins
+
+[bettergln](https://github.com/mupen64/bettergln) - Lightweight video plugin with MGE support
+
+[TASInput](https://github.com/mupen64/TASInput) - Powerful input plugin designed for TASing
+
+[better-azi](https://github.com/mupen64/better-azi) - Feature-rich audio plugin
+
+[mupen-rsp](https://github.com/mupen64/mupen-rsp) - Fast RSP plugin
+
+## Lua Scripts
+
+[SM64 Lua Redux](https://github.com/Mupen64-Rewrite/SM64LuaRedux) - Powerful TASing utility for Super Mario 64
