@@ -12,6 +12,8 @@ A non-exhaustive list:
 
 [mupen-rsp](https://github.com/mupen64/mupen-rsp) - Fast RSP plugin
 
+[No-Plugins](https://github.com/mupen64/No-Plugins) - No-op plugins used for debugging and testing
+
 ## Lua Scripts
 
 [SM64 Lua Redux](https://github.com/Mupen64-Rewrite/SM64LuaRedux) - Powerful TASing utility for Super Mario 64
