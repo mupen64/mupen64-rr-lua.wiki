@@ -80,3 +80,7 @@ The mapping of Mupen64 versions to extended version numbers is as follows:
 | - | - | - |
 | 0 | WiiVC | Whether the movie was recorded with WiiVC emulation mode enabled.<br>Valid on versions: `1`
 | Rest | Reserved | Must be 0, or a warning will be shown on playback. |
+
+# ST
+
+See https://github.com/Eddio0141/Mupen64-ST-file-format.
