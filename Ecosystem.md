@@ -16,4 +16,6 @@ A non-exhaustive list:
 
 ## Lua Scripts
 
+[mupen-lua-ugui](https://github.com/Aurumaker72/mupen-lua-ugui) - Flexible immediate-mode Lua GUI library
+
 [SM64 Lua Redux](https://github.com/Mupen64-Rewrite/SM64LuaRedux) - Powerful TASing utility for Super Mario 64
