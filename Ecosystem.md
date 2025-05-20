@@ -14,7 +14,9 @@ A non-exhaustive list:
 
 [No-Plugins](https://github.com/mupen64/No-Plugins) - No-op plugins used for debugging and testing
 
-## Lua Scripts
+## Lua
+
+[Wade7's MupenLuaDoc](https://wade7wastaken.github.io/MupenLuaDoc/) - Official rendered mirror of the Mupen64 Lua API documentation
 
 [mupen-lua-ugui](https://github.com/Aurumaker72/mupen-lua-ugui) - Flexible immediate-mode Lua GUI library
 
