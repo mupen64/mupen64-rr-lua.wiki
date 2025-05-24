@@ -38,3 +38,10 @@ If you have a selection but the input groupbox has the caption "Warping...", you
 
 Editing multicontroller movies is possible because all controllers' input are flattened into the Piano Roll, but comes with confusing drawbacks such as the playhead being limited to multiples of the controller count.
 
+
+# Capturing
+
+**Q: I'm getting the error "The current video plugin has no readScreen implementation."**
+
+**A:** Try another video plugin, preferably an [officially supported one](https://github.com/mupen64/mupen64-rr-lua/wiki/Ecosystem#plugins).
+
