@@ -11,12 +11,6 @@ If you notice the emulator slowing down too much during playback or recording, t
 
 If you don't use the piano roll or the seeker, seek savestates can be disabled by setting the interval to 0.
 
-# Enable Async Executor
-
-![image](https://github.com/user-attachments/assets/7865142d-2729-4974-a32a-88fd105dd6cf)
-
-The Async Executor lowers general interaction latency and should be turned on whenever possible.
-
 # Enable ROM cache
 
 ![image](https://github.com/user-attachments/assets/c7d34713-3d3a-478f-85f6-ee6106f63c82)
@@ -39,13 +33,4 @@ Set it to `0` for the fastest emulation.
 
 # Plugin Choice
 
-The current choice of plugins for an optimal balance between stability and performance is as follows:
-
-![image](https://github.com/user-attachments/assets/cb688bbd-bec3-4097-aa35-704d10f5e4cb)
-
-For better performance but reduced stability, GLideN64 can be used.
-
-For TASing workloads which don't use the [[Piano Roll|Piano Roll]], [TASInput](https://github.com/Mupen64-Rewrite/TASInput) can be used.
-
-A new alternative to the Mupen64 HLE RSP Plugin is the Mupen64 port of the [Mupen64plus RSP plugin](https://github.com/Aurumaker72/mupen64plus-rsp-hle).
-
+Use the [officially supported Plugins](https://github.com/mupen64/mupen64-rr-lua/wiki/Ecosystem#plugins).
