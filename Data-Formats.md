@@ -10,7 +10,7 @@ They are made up of a 1024-byte long header, followed by a variable-size sequenc
 | uint32_t | Version | Must be `3`
 | uint32_t | UID | Used to correlate a movie with its savestate
 | uint8_t | VI/s | The amount of VIs generated per second.<br>Can also be determined using the country code.
-| uint8_t | Controller count | The amount of connected controllers<br>Must be lower than `4`<br>Can also be determined using the controller flags.
+| uint8_t | Controller count | The amount of connected controllers<br>Must be lower than or equal to `4`<br>Can also be determined using the controller flags.
 | uint8_t | Extended version | The version number of the extended section.<br>See extended format section.
 | uint8_t | Extended flags | The extended flags.<br>See extended format section.
 | uint32_t | Sample count | Number of input samples. Determines the element count of the input stream beginning at offset `1024`.
