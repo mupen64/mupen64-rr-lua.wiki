@@ -28,6 +28,8 @@ VFW is the legacy encoder implementation.
 
 To produce videos with reasonable quality and size, it's recommended to install the [x264vfw codec](https://sourceforge.net/projects/x264vfw/) and select it in the VFW codec dialog upon starting a capture.
 
+When using x264vfw, you must enable "Zero Latency" in the codec settings ("Configure..." in the codec dialog) to avoid desyncs.
+
 ## FFmpeg
 
 The FFmpeg encoder requires an installation of FFmpeg to work.
