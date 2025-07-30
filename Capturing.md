@@ -45,6 +45,7 @@ If FFmpeg is still not detected by Mupen, check that the FFmpeg path in the Mupe
 | Performance is acceptable         | ✅ | ✅ | ❌ | ✅ |
 | Lua Capture                       | ❌ | ❌ | ✅ | ✅ |
 | Works when minimized or occluded  | ✅ | ✅ | ❌ | ✅ |
+| Works with plugins without MGE or readScreen  | ❌ | ✅ | ✅ | ❌ |
 
 It's generally recommended to only use the Hybrid capture mode, unless you have special requirements.
 
