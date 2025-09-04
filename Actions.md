@@ -226,6 +226,12 @@ If enabled, rerecording is disabled and it becomes impossible to modify the curr
 
 This means that loading a savestate created during the currently playing movie won't begin recording from the point of the savestate onwards, but keep the playback state. Additionally, the Piano Roll also enters read-only mode and disallows modification of inputs.
 
+## Wait at Movie End
+
+Toggles waiting at movie end.
+
+If enabled, the emulator will pause at the last frame of a movie during playback and not allow unpausing until you either load a savestate from a different frame or reset the ROM.
+
 # Utilities
 
 ## Show RAM start...
