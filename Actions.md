@@ -1,6 +1,4 @@
-Interactions inside Mupen64 happen primarily in its menus.
-
-This page contains a breakdown of all menu items along with their functionality and is hierarchically structured like the in-app menus.
+This page contains a breakdown of all menu actions along with their functionality and is hierarchically structured like the in-app menus.
 
 # File
 
@@ -26,10 +24,6 @@ Contains a list of the most recently used ROMs, with the latest ones at the top.
 
 The list can be frozen, which prevents it being changed, or reset, which clears all items.
 
-## Load Latest ROM
-
-Starts emulation with the first element in the recent ROM list.
-
 ## Exit
 
 Exits the program.
@@ -38,19 +32,27 @@ Exits the program.
 
 ## Pause
 
-Pauses or unpauses emulation by 25%.
+Pauses or unpauses emulation.
 
 ## Speed Down
 
-Decreases the emulator's speed by 25%.
+Decreases the emulator's speed by 5%.
+
+## Speed Up
+
+Increases the emulator's speed by 5%.
 
 ## Reset Speed
 
 Resets the emulator's speed to 100%.
 
-## Speed Up
+## Fast-Forward
 
-Increases the emulator's speed.
+Toggles unlimited emulation speed.
+
+## GS Button
+
+Toggles the GameShark trigger button. Only has an effect when cheats utilizing the GameShark button state are active.
 
 ## Frame Advance
 
@@ -58,7 +60,7 @@ Advances the emulator by one frame.
 
 The emulator will remain paused after the frame advance operation completes and can be unpaused manually.
 
-## Multi-Frame Advance `n`x
+## Multi-Frame Advance
 
 Advances the emulator by the amount of frames specified in the menu item's name.
 
@@ -66,29 +68,73 @@ If the amount of frames to advance by is negative, the emulator will try to go b
 
 The emulator will remain paused after the frame advance operation completes and can be unpaused manually.
 
-## Take Screenshot
+## Multi-Frame Advance -1
 
-Takes a screenshot of the current game view.
+Decrements the Multi-Frame Advance index by 1.
 
-This operation is implemented by the video plugin and can vary in quality and stability.
+## Multi-Frame Advance +1
+
+Increments the Multi-Frame Advance index by 1.
+
+## Multi-Frame Advance Reset
+
+Sets the Multi-Frame Advance index to 0.
 
 ## Save State
 
-Saves a state to the current slot.
+### Save Current Slot
+
+Saves a state to the currently selected slot.
 
 The current slot can be seen in the last segment of the statusbar and ranges from 1 to 10.
 
 Slot-based savestates are saved to disk in the directory specified in `Options > Settings... > Directories > Use default (/save)`
 
+### Save as File
+
+Saves a state to a file.
+
+### Save Slot 1-10
+
+Saves a state and sets the current slot to the specified slot.
+
 ## Load State
 
-Loads a state from the current slot.
+### Load Current Slot
+
+Loads a state from the currently selected slot.
 
 The same rules apply as for saving a state, with some additional exceptions.
 
 If a movie is being recorded or played back, loading a state from created in another movie (or none at all) might cause a desync and requires user confirmation.
 
 If the desired savestate was created on another ROM, loading it might destabilize the emulator and thus also requires user confirmation.
+
+### Load from File
+
+Loads a state from a file.
+
+### Load Slot 1-10
+
+Loads a state and sets the current slot to the specified slot.
+
+## Current State Slot
+
+### Slot 1-10
+
+Sets the current slot to the specified slot.
+
+## Undo Load Slot
+
+Restores the game state prior to the most recent state load.
+
+## Take Screenshot
+
+Takes a screenshot of the current game view.
+
+This operation is implemented by the video plugin and can vary in quality and stability.
+
+
 
 ## Save State As...
 
@@ -103,22 +149,6 @@ Same as loading a savestate from a slot, but from a file.
 Restores the state which was present prior to loading the most recent savestate.
 
 The accompanying option must be enabled in the settings for this to work.
-
-## Multi-Frame Advance +1
-
-Increments the Multi-Frame Advance index by 1.
-
-## Multi-Frame Advance -1
-
-Decrements the Multi-Frame Advance index by 1.
-
-## Multi-Frame Advance Reset
-
-Sets the Multi-Frame Advance index to 0.
-
-## Current Save State
-
-Allows choosing the current savestate slot.
 
 # Options
 
@@ -146,7 +176,7 @@ Shows the settings dialog for the currently selected input plugin.
 
 Shows the settings dialog for the currently selected RSP plugin.
 
-## Show Statusbar
+## Statusbar
 
 Shows or hides the statusbar.
 
