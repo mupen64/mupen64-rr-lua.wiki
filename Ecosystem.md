@@ -12,8 +12,6 @@ A non-exhaustive list:
 
 [mupen-rsp](https://github.com/mupen64/mupen-rsp) - Fast RSP plugin
 
-[No-Plugins](https://github.com/mupen64/No-Plugins) - No-op plugins used for debugging and testing
-
 ## Lua
 
 [Wade7's MupenLuaDoc](https://wade7wastaken.github.io/MupenLuaDoc/) - Official rendered mirror of the Mupen64 Lua API documentation
