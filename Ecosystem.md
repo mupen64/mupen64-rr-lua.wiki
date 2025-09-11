@@ -4,7 +4,7 @@ A non-exhaustive list:
 
 ## Plugins
 
-[bettergln](https://github.com/mupen64/bettergln) - Lightweight video plugin with MGE support
+[TASVideo](https://github.com/mupen64/TASVideo) - Lightweight Mupen64 video plugin geared towards a fast TASing workflow.
 
 [TASInput](https://github.com/mupen64/TASInput) - Powerful input plugin designed for TASing
 
