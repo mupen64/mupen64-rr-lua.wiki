@@ -4,13 +4,13 @@ A non-exhaustive list:
 
 ## Plugins
 
-[TASVideo](https://github.com/mupen64/TASVideo) - Lightweight Mupen64 video plugin geared towards a fast TASing workflow.
+[TAS Video](https://github.com/mupen64/TASVideo)
 
-[TASInput](https://github.com/mupen64/TASInput) - Powerful input plugin designed for TASing
+[TAS Input](https://github.com/mupen64/TASInput)
 
-[better-azi](https://github.com/mupen64/better-azi) - Feature-rich audio plugin
+[better-azi](https://github.com/mupen64/better-azi)
 
-[mupen-rsp](https://github.com/mupen64/mupen-rsp) - Fast RSP plugin
+[TAS RSP](https://github.com/mupen64/mupen64-rr-lua)
 
 ## Lua
 
