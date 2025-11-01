@@ -1,5 +1,7 @@
 Emulator performance is crucial in an efficient TASing workflow. 
 
+The [Mupen64 Repack](https://github.com/mupen64/repack) is tuned for performance, so use that as a baseline.
+ 
 This page details some tips for improving performance.
 
 
@@ -30,7 +32,3 @@ When developing romhacks or in a situation where ROM contents change often, this
 Increasing the fast-forward skip frequency is generally the best way to squeeze more performance out of the emulator. 
 
 Set it to `0` for the fastest emulation.
-
-# Plugin Choice
-
-Use the [officially supported Plugins](https://github.com/mupen64/mupen64-rr-lua/wiki/Ecosystem#plugins).
