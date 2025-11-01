@@ -322,15 +322,15 @@ Checks for updates by comparing the running program's version to that of the lat
 
 If an update is available, you will get an option to download the new executable.
 
-## About Mupen64...
+## About
 
 Shows information about the program.
 
 # Lua Script
 
-## New Instance...
+## Show Instances
 
-Shows a Lua Instance dialog.
+Shows the Lua Instances dialog.
 
 (TODO: Needs separate page)
 
@@ -339,10 +339,6 @@ Shows a Lua Instance dialog.
 Contains a list of the most recently used scripts, with the latest ones at the top.
 
 The list can be frozen, which prevents it being changed, or reset, which clears all items.
-
-## Load Latest Script
-
-Starts a Lua script with the first element in the recent script list.
 
 ## Close All
 
